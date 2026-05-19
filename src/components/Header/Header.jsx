@@ -79,7 +79,7 @@ function Header() {
           {/* Notification */}
           <button className={styles.iconButton}>
             <Bell size={20} />
-            <span className={styles.notificationBadge}>4</span>
+            <span className={styles.notificationBadge}></span>
           </button>
 
           {/* Profile */}
